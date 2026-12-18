@@ -38,7 +38,7 @@
 	},
 	"dependencies": {
 		"@mdi/js": "^7.4.47",
-		"bcp-47-match": "^2.0.3",
+		"bcp-47-match": "^3.0.0",
 		"component-register": "^0.8.8",
 		"messageformat": "4.0.0-13",
 		"pino": "10.1.0",
